@@ -68,3 +68,12 @@ main {
         }
     }
 }
+.about {
+    margin-top: 2rem;
+    p {
+        margin: 0 0 0.75rem;
+    }
+    .links a + a {
+        margin-left: 1rem;
+    }
+}

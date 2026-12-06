@@ -2,10 +2,11 @@
 layout: default
 ---
 
-<div class="home">
-    <ul class="posts">
-        {% for post in site.posts %}
-        <li><span>{{ post.date | date: site.date_format }}</span><a href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a></li>
-        {% endfor %}
-    </ul>
+<div class="about">
+    <p>Software engineer</p>
+    <p class="links">
+        <a href="mailto:arafsheikh@gmail.com">Email</a>
+        <a href="https://github.com/arafsheikh">GitHub</a>
+        <a href="https://www.linkedin.com/in/sheikharaf/">LinkedIn</a>
+    </p>
 </div>
